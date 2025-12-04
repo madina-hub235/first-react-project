@@ -1,0 +1,22 @@
+#input {
+    width: 200px;
+    height: 30px;
+    border: 1px solid;
+    font-size: 18px;
+    font-weight: 200;
+}
+
+.password_text {
+    font-size: 50px;
+    font-weight: 200;
+    color: black;
+}
+
+#storage_buttons {
+    width: 70px;
+    height: 30px;
+    border: 1px solid;
+    font-size: 18px;
+    font-weight: 200;
+    margin-left: 10px;
+}

@@ -1,0 +1,56 @@
+.card {
+  width: 400px;
+  height: 500px;
+  background-color: rgb(119, 50, 29);
+  border-radius: 20px;
+}
+
+.card_holder {
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+h1 {
+  font-size: 70px;
+  color: white;
+  text-align: center;
+  font-weight: 400;
+}
+
+button {
+  width: 190px;
+  height: 70px;
+  border-radius: 10px;
+  border: none;
+  background-color: white;
+  font-weight: 300;
+  font-size: 22px;
+}
+
+button:hover {
+  transition: .2s ease;
+  background-color: #dcdcdc;
+}
+
+.btn_holder1 {
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+  gap: 10px;
+}
+
+.btn_holder2 {
+   display: flex;
+  justify-content: center;
+  padding-top: 10px;
+  gap: 30px;
+}
+
+.btn{
+  background-color: red;
+}
+
+.btn1{
+  background-color: blue;
+}

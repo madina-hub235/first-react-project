@@ -1,0 +1,32 @@
+button {
+    width: 100px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid lightslategray;
+    font-size: 22px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+button.active {
+    background-color: rgb(198, 197, 197);
+}
+
+.btns button:hover{ 
+    background-color: rgb(218, 218, 218);
+}
+
+.Store img {
+    width: 450px;
+    height: 300px;
+    object-fit: contain;
+    margin-left: 550px;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: 480px;
+    gap: 20px;
+}

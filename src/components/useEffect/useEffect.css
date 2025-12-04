@@ -1,0 +1,21 @@
+ .nature {
+    padding: 20px;
+ }
+
+ .big_picture {
+    width: 520px;
+    height: 300px;
+    object-fit: cover;
+ }
+
+ .small_pictures_holder {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+ }
+
+ .small_pictures {
+    width: 150px;
+    height: 85px;
+    object-fit: cover;
+ }

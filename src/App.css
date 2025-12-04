@@ -1,0 +1,61 @@
+/* .square {
+  width: 120px;
+  height: 80px;
+  background-color: blue;
+  border-radius: 3px;
+  border: none;
+  color: white;
+  font-weight: 300;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.active {
+  background-color: red;
+}
+
+.btn_wrapper {
+  margin-left: 150px;
+  display: flex;
+  gap: 40px;
+}
+
+ul {
+  margin-top: 100px;
+  margin-left: 130px;
+}
+
+.li {
+  font-size: 20px;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.active2 {
+  color: red;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+
+.box {
+  width: 200px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.box img {
+  width: 50%;
+}
